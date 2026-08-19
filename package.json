@@ -1,0 +1,21 @@
+{
+  "name": "generation_demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenAI 图像生成 / 编辑接口测试页面（Image API，支持中转站）",
+  "scripts": {
+    "build": "tsx src/build.ts && tsx src/page.ts",
+    "page": "tsx src/page.ts",
+    "start": "tsx src/server.ts",
+    "dev": "tsx watch src/server.ts"
+  },
+  "dependencies": {
+    "esbuild": "^0.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
